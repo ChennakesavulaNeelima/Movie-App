@@ -1,16 +1,32 @@
-# React + Vite
+#Movie App:
+This is a movie app built using React.js.
+It allows users to browse popular movies, search for movies by name, and filter movies based on the release year. Movie data is fetched from an external API and displayed with details like poster and release date.
+I built this project to practice API integration, React hooks, and frontend project structure.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+#What this app does:
+Displays a list of popular movies
+Allows users to search movies by title
+Filter movies by release year
+Shows movie poster and release date
+Responsive layout for different screen sizes
 
-Currently, two official plugins are available:
+#Tech used:
+React.js
+JavaScript
+HTML
+CSS
+Movie API
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+#Why I built this:
+This project helped me understand:
+Fetching data from APIs
+Using useState and useEffect
+Managing state for search and filters
+Building reusable React components
 
-## React Compiler
+#Note:
+This project is built for learning purposes only.
+There is no backend or authentication.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+#Author:
+Neelima Chennakesavula
